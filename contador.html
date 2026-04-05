@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador de Caracterias</title>
+</head>
+<style>
+    body{ 
+        font: normal 25px arial;
+        text-align: center;
+        line-height: 50px;
+        background-color: #44449b;
+        margin: 0px;
+        padding: 15px;
+    }
+
+    h1{
+        color: white;
+        font: bold 50px Arial ;
+        background-color: #242492;
+        padding: 30px 0px;
+        margin: 0px;
+        margin-bottom: 35px;
+    }
+
+    p {
+        background-color: white;
+        width: 500px;
+        margin: auto;
+        padding: 15px;
+    }
+
+    #negrito{
+        text-decoration: underline;
+        font-weight: bold;
+    }
+</style>
+<body>
+    <h1>Contador de Caracterias <br> de Nomes</h1>
+    <script>
+       var nome = window.prompt('Digite seu nome, por favor')
+       document.writeln(`<p>Olá, <strong>${nome}</strong> seu nome tem <strong id="negrito">${nome.length} letras</strong></p> <br/>`)
+       document.writeln(`<p>Seu nome em maiúsculas é "<strong>${nome.toUpperCase()}</strong>"</p><br/>`)
+       document.writeln(`<p>Seu nome em minúsculas é "<strong>${nome.toLowerCase()}</strong>"</p><br/>`)
+    </script>
+</body>
+</html>
